@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b1020">
+<title>YKU Studio | Official Website</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0b1020;
+    color: #ffffff;
+}
+header {
+    padding: 24px;
+    text-align: center;
+    border-bottom: 1px solid #293044;
+}
+.logo {
+    font-size: 30px;
+    font-weight: 900;
+    letter-spacing: 5px;
+    color: #f5c451;
+}
+.hero {
+    padding: 85px 24px;
+    text-align: center;
+    background: radial-gradient(
+        ellipse at top,
+        #29354e,
+        #0b1020 75%
+    );
+}
+.hero h1 {
+    font-size: clamp(40px, 8vw, 64px);
+    margin: 15px 0;
+}
+.hero p {
+    color: #b6bfd0;
+    line-height: 1.8;
+    max-width: 600px;
+    margin: 20px auto 35px;
+}
+.gold {
+    color: #f5c451;
+}
+.button {
+    display: inline-block;
+    background: #f5c451;
+    color: #101522;
+    padding: 15px 30px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+section {
+    max-width: 1000px;
+    margin: auto;
+    padding: 45px 24px;
+}
+.games {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit, minmax(250px, 1fr)
+    );
+    gap: 20px;
+}
+.game {
+    padding: 28px;
+    border-radius: 18px;
+    background: #141c30;
+    border: 1px solid #30394d;
+}
+.game-icon {
+    font-size: 48px;
+}
+.game p, .about {
+    color: #b6bfd0;
+    line-height: 1.8;
+}
+.status {
+    display: inline-block;
+    color: #f5c451;
+    background: #252638;
+    padding: 8px 14px;
+    border-radius: 20px;
+    font-size: 12px;
+}
+footer {
+    border-top: 1px solid #293044;
+    padding: 35px 20px;
+    text-align: center;
+    color: #929cb0;
+    font-size: 14px;
+}
+footer a {
+    color: #f5c451;
+    text-decoration: none;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">YKU STUDIO</div>
+</header>
+
+<div class="hero">
+    <div class="gold">INDEPENDENT GAME STUDIO</div>
+    <h1>Hayal Et.<br>
+    <span class="gold">Oyna. Kazan.</span></h1>
+    <p>
+        Eğlenceli, yenilikçi ve sürükleyici
+        mobil oyun deneyimleri geliştiriyoruz.
+        YKU Studio dünyasına hoş geldiniz.
+    </p>
+    <a class="button" href="#games">
+        Oyunlarımızı Keşfet
+    </a>
+</div>
+
+<section id="games">
+    <h2>Oyunlarımız</h2>
+
+    <div class="games">
+
+        <div class="game">
+            <div class="game-icon">💰</div>
+            <h2>1 Milyona Sat</h2>
+            <p>
+                Ticaret yap, pazarlık et,
+                doğru yatırımlarla sermayeni büyüt
+                ve milyoner olma yolunda ilerle.
+            </p>
+            <span class="status">YKU STUDIO GAME</span>
+        </div>
+
+        <div class="game">
+            <div class="game-icon">🚘</div>
+            <h2>Sarı Site İlan</h2>
+            <p>
+                Araç al, araç sat,
+                fırsatları değerlendir ve
+                kendi otomobil imparatorluğunu kur.
+            </p>
+            <span class="status">YKU STUDIO PROJECT</span>
+        </div>
+
+    </div>
+</section>
+
+<section>
+    <h2>Hakkımızda</h2>
+    <p class="about">
+        YKU Studio, mobil oyunlar geliştiren
+        bağımsız bir oyun stüdyosudur.
+        Amacımız, oyunculara kaliteli,
+        eğlenceli ve özgün oyun deneyimleri sunmaktır.
+    </p>
+</section>
+
+<footer>
+    <p>© 2026 YKU Studio. Tüm hakları saklıdır.</p>
+    <a href="privacy.html">Gizlilik Politikası</a>
+</footer>
+
+</body>
+</html>
