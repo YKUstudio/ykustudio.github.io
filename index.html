@@ -10,6 +10,9 @@
 * {
     box-sizing: border-box;
 }
+html {
+    scroll-behavior: smooth;
+}
 body {
     margin: 0;
     font-family: Arial, sans-serif;
@@ -63,21 +66,21 @@ section {
     margin: auto;
     padding: 45px 24px;
 }
-.games {
-    display: grid;
-    grid-template-columns: repeat(
-        auto-fit, minmax(250px, 1fr)
-    );
-    gap: 20px;
-}
 .game {
-    padding: 28px;
-    border-radius: 18px;
-    background: #141c30;
-    border: 1px solid #30394d;
+    padding: 45px 25px;
+    text-align: center;
+    border-radius: 24px;
+    background: linear-gradient(
+        145deg, #202b43, #141c30
+    );
+    border: 1px solid #655334;
 }
 .game-icon {
-    font-size: 48px;
+    font-size: 85px;
+}
+.game h2 {
+    font-size: 38px;
+    color: #f5c451;
 }
 .game p, .about {
     color: #b6bfd0;
@@ -86,10 +89,29 @@ section {
 .status {
     display: inline-block;
     color: #f5c451;
-    background: #252638;
-    padding: 8px 14px;
+    background: #302b25;
+    padding: 10px 20px;
     border-radius: 20px;
     font-size: 12px;
+    letter-spacing: 2px;
+}
+.features {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit, minmax(120px, 1fr)
+    );
+    gap: 12px;
+    margin: 30px 0;
+}
+.feature {
+    background: #0b1020;
+    border-radius: 12px;
+    padding: 20px 10px;
+}
+.feature span {
+    display: block;
+    font-size: 28px;
+    margin-bottom: 12px;
 }
 footer {
     border-top: 1px solid #293044;
@@ -112,62 +134,98 @@ footer a {
 </header>
 
 <div class="hero">
-    <div class="gold">INDEPENDENT GAME STUDIO</div>
+    <div class="gold">
+        INDEPENDENT GAME STUDIO
+    </div>
+
     <h1>Hayal Et.<br>
     <span class="gold">Oyna. Kazan.</span></h1>
+
     <p>
         Eğlenceli, yenilikçi ve sürükleyici
         mobil oyun deneyimleri geliştiriyoruz.
         YKU Studio dünyasına hoş geldiniz.
     </p>
+
     <a class="button" href="#games">
-        Oyunlarımızı Keşfet
+        Oyunumuzu Keşfet
     </a>
 </div>
 
 <section id="games">
+
     <h2>Oyunlarımız</h2>
 
-    <div class="games">
+    <div class="game">
 
-        <div class="game">
-            <div class="game-icon">💰</div>
-            <h2>1 Milyona Sat</h2>
-            <p>
-                Ticaret yap, pazarlık et,
-                doğru yatırımlarla sermayeni büyüt
-                ve milyoner olma yolunda ilerle.
-            </p>
-            <span class="status">YKU STUDIO GAME</span>
+        <span class="status">
+            YKU STUDIO ORIGINAL
+        </span>
+
+        <div class="game-icon">💰</div>
+
+        <h2>1 Milyona Sat</h2>
+
+        <p>
+            Küçük adımlarla büyük bir servet kur.
+            Ticaret yap, pazarlık et,
+            fırsatları değerlendir ve
+            milyoner olma yolunda ilerle.
+        </p>
+
+        <div class="features">
+
+            <div class="feature">
+                <span>🤝</span>
+                Pazarlık
+            </div>
+
+            <div class="feature">
+                <span>📈</span>
+                Ticaret
+            </div>
+
+            <div class="feature">
+                <span>💵</span>
+                Sermaye
+            </div>
+
+            <div class="feature">
+                <span>🏆</span>
+                Başarı
+            </div>
+
         </div>
 
-        <div class="game">
-            <div class="game-icon">🚘</div>
-            <h2>Sarı Site İlan</h2>
-            <p>
-                Araç al, araç sat,
-                fırsatları değerlendir ve
-                kendi otomobil imparatorluğunu kur.
-            </p>
-            <span class="status">YKU STUDIO PROJECT</span>
-        </div>
+        <span class="status">
+            MOBİL OYUN
+        </span>
 
     </div>
+
 </section>
 
 <section>
     <h2>Hakkımızda</h2>
+
     <p class="about">
         YKU Studio, mobil oyunlar geliştiren
         bağımsız bir oyun stüdyosudur.
         Amacımız, oyunculara kaliteli,
-        eğlenceli ve özgün oyun deneyimleri sunmaktır.
+        eğlenceli ve özgün oyun deneyimleri
+        sunmaktır.
     </p>
 </section>
 
 <footer>
-    <p>© 2026 YKU Studio. Tüm hakları saklıdır.</p>
-    <a href="privacy.html">Gizlilik Politikası</a>
+    <p>
+        © 2026 YKU Studio.
+        Tüm hakları saklıdır.
+    </p>
+
+    <a href="privacy.html">
+        Gizlilik Politikası
+    </a>
 </footer>
 
 </body>
